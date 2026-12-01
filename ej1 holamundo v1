@@ -1,0 +1,16 @@
+<?php
+// Vamos a utilizar la función echo.
+echo "Hola mundo";
+/*
+La función echo permite mostrar texto por pantalla.
+A diferencia de print, echo puede mostrar varios argumentos
+y no devuelve ningún valor.
+/
+// Vamos a utilizar la función print.
+print "Hola mundo";
+/*
+La función print también permite mostrar texto por pantalla.
+A diferencia de echo, print solo acepta un argumento
+y devuelve siempre el valor 1.
+/
+?>
