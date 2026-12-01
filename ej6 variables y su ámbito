@@ -1,0 +1,21 @@
+<?php
+$variableGlobal = 10;
+function ejemploLocal() {
+$variableLocal = 20;
+echo "Variable local: " . $variableLocal . "<br>";
+}
+function ejemploGlobal() {
+global $variableGlobal;
+echo "Variable global: " . $variableGlobal . "<br>";
+}
+function ejemploStatic() {
+static $contador = 0;
+$contador++;
+echo "Variable static: " . $contador . "<br>";
+}
+ejemploLocal();
+ejemploGlobal();
+ejemploStatic();
+ejemploStatic();
+ejemploStatic();
+?>
