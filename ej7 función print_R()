@@ -1,0 +1,13 @@
+<?php
+$nombre = "Izan";
+$edad = 19;
+$notas = array(7, 8, 9, 10);
+echo "Variable nombre: ";
+print_r($nombre);
+echo "<br>Variable edad: ";
+print_r($edad);
+echo "<br>Array de notas: ";
+echo "<pre>";
+print_r($notas);
+echo "</pre>";
+?>
